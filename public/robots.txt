@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://autobedrijf-schaap.nl/sitemap.xml
